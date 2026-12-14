@@ -1,6 +1,6 @@
 # sae2-01
 # Auteurs
-Damien FAY (fay0026) et Paco JACQUEMAIN (jacq0223)
+Léna JACQUEMAIN
 
 # Fonctionnalités
 ## Navigation
